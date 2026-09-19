@@ -3,12 +3,13 @@
   "repository": "dofaromg/Mrl_w01234567",
   "base_commit": "0b80c54dbc5f148d7f6df39d3addcc724a4c7a16",
   "status": "REVIEW_CANDIDATE_NOT_MERGED",
-  "expected_file_count": 16,
+  "expected_file_count": 17,
   "expected_files": [
     ".copilot/Mrliou_structure_authorization.py",
     ".copilot/generator/emoji_indexer.py",
     ".copilot/scanner/structure_scanner.py",
     ".copilot/triggers/smart_updater.py",
+    ".github/workflows/blank.yml",
     ".github/workflows/runner-version-check.yml",
     ".github/workflows/structure-indexer.yml",
     "config/MRL_AUTHORIZATION_REGISTRY_v1.json",
@@ -70,7 +71,11 @@
       "docs/Mrliou_MRL_Legacy_Indexer_Repair_R05.md",
       "config/Mrliou_Structure_Authorization_Delivery_v1.json"
     ],
-    ".github/workflows/runner-version-check.yml": []
+    ".github/workflows/runner-version-check.yml": [],
+    ".github/workflows/blank.yml": [
+      "package.json",
+      "package-lock.json"
+    ]
   },
   "payload": [
     {
@@ -109,11 +114,6 @@
       "sha256": "7b2395fc9d95a0c0615fb93d070873461b1ce27bd32b7ea98b1ba9f61003762e"
     },
     {
-      "path": "docs/Mrliou_MRL_Legacy_Indexer_Repair_R05.md",
-      "size_bytes": 2635,
-      "sha256": "908c90ec63696e3d4ba8dc441d7e29cabf633e8f0fd83b5f36af401de636383c"
-    },
-    {
       "path": "docs/Mrliou_MRL_Legacy_Indexer_Repair_R05_original/.copilot/generator/emoji_indexer.py",
       "size_bytes": 11755,
       "sha256": "c1365fa9a77b6788bd9f1295e94fa57b2c0965a54151af3ea53026cdcae03a6b"
@@ -147,8 +147,22 @@
       "path": "tests/test_Mrliou_structure_authorization.py",
       "size_bytes": 29262,
       "sha256": "ceb27b0077f29515e41bec68c6e916b2a55bb41e467b365340086edc24ca9d77"
+    },
+    {
+      "path": ".github/workflows/blank.yml",
+      "size_bytes": 2524,
+      "sha256": "a0ed7293f27c5853e4ea6b6a8e4b890c7cdad438135d2e1dcd5e5de47124b37f"
+    },
+    {
+      "path": "docs/Mrliou_MRL_Legacy_Indexer_Repair_R05.md",
+      "size_bytes": 3006,
+      "sha256": "bc6166761b76a239dffd0278d8634e4012041b1261bc4aad6c1f06d17638fb85"
     }
   ],
   "review_branch": "Mrliou/mrl-authorization-repair-r07",
-  "revision": "R07_CI_CORRECTION"
+  "revision": "R08_NODE_DEPENDENCY_SETUP",
+  "external_repository_dependencies": [
+    "package.json",
+    "package-lock.json"
+  ]
 }
