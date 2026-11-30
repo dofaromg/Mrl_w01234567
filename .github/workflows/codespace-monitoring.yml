@@ -21,12 +21,6 @@ jobs:
         run: |
           type -p gh > /dev/null || (echo "GitHub CLI not found" && exit 1)
       
-      - name: Authenticate GitHub CLI
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          echo "$GH_TOKEN" | gh auth login --with-token
-      
       - name: Check Codespace Status
         id: check
         env:
